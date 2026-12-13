@@ -1,9 +1,0 @@
-Plaintext
-
-numpy
-pandas
-scikit-learn
-joblib
-matplotlip
-seaboarn 
-flask
